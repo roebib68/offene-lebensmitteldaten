@@ -1,0 +1,4 @@
+[
+ {"name": "ausschreibungen-lebensmittel", "frage": "buyer-country IN (DEU) AND classification-cpv IN (15000000 15800000 15810000 15600000 15894200 55321000 55523100 55524000)"},
+ {"name": "ausschreibungen-allergene", "frage": "buyer-country IN (DEU) AND (FT ~ Allergene OR FT ~ Allergenkennzeichnung OR FT ~ Lebensmittelkennzeichnung OR FT ~ Nährwertkennzeichnung)"}
+]
