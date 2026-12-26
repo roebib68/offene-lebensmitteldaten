@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: "17 5 * * *"
   workflow_dispatch:
+  push:
+    paths: [sammeln.py, suchen.json, .github/workflows/sammeln.yml]
 permissions:
   contents: write
 concurrency: sammeln
